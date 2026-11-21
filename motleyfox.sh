@@ -20,7 +20,7 @@ E97="$(printf "\e[97m")"      # foreground: bright white
 E107="$(printf "\e[107m")"    # background: bright white
 I4='    '
 I8='        '
-PROFILES="${HOME}/Library/Application Support/Firefox/Profiles"
+PROFILES="${HOME}/.motleyfox/Profiles"
 PROG="${0##*/}"
 USAGE="\
 Usage:  ${PROG} [NAME[:COLOR]..]

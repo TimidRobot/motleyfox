@@ -6,8 +6,7 @@ identity separation with clear app switching.
 > [!NOTE]
 > This project is in no way associated with Firefox. Mozilla owns the trademark
 > for "Firefox":
-> - Firefox: [The new, fast browser for Mac, PC and Linux |
->   Firefox][firefox]
+> - Firefox: [The new, fast browser for Mac, PC and Linux | Firefox][firefox]
 > - [List of Mozilla Trademarks][moztm]
 
 [firefox]: https://www.mozilla.org/en-US/firefox/
@@ -68,6 +67,11 @@ For each `NAME` or (`NAME:COLOR`) it is invoked with, it:
 ## Requirements
 
 - Execution
+  - Create non-library Profiles directory (to bypass macOS protections)
+    ```shell
+    mkdir -p ~/.motleyfox/Profiles
+    ln -s ~/.motleyfox/Profiles ~/Library/Application\ Support/Firefox/
+    ```
   - [GitHub - mklement0/fileicon][fileicon]: _macOS CLI for managing custom
     icons for files and folders · GitHub_
     - (`motleyfox.sh` will still complete successfully even if it can't update
@@ -97,9 +101,9 @@ following keys are impacted
 - motleyfox.sh
   - [LICENSE](LICENSE) (Expat License/[MIT License][mit])
 - [Firefox, Decorative Outline Icon - Icons8][icons8]
-  - [CC BY-ND 3.0][ccbynd]
+  - [CC BY-ND 3.0][ccbynd30]
   - Icon style: Cute Outline, Dotted
 
-[mit]:http://www.opensource.org/licenses/MIT
-[icons8]:https://icons8.com/icon/set/firefox/wired
-[ccbynd]:https://creativecommons.org/licenses/by-nd/3.0/
+[mit]: http://www.opensource.org/licenses/MIT
+[icons8]: https://icons8.com/icon/set/firefox/wired
+[ccbynd30]: https://creativecommons.org/licenses/by-nd/3.0/
